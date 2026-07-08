@@ -40,4 +40,3 @@ public/: images and files
 
 - all the triangles are done in CSS ::before and ::after
 - responsive design using [[https://utopia.fyi/clamp/calculator/][utopia clamps]]
-- ! the 404 file doesn't work!

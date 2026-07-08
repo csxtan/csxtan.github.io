@@ -23,15 +23,17 @@ let lastUpdated = todayMonth.concat(" ", today.getFullYear().toString() );
     <div class="main">
       <img class="headshot" src="face.jpg" alt="Cindy" />
       <slot />
+      <!-- for some reason without this, the last inline list renders bad -->
+      <div/>  
     </div>
 
     <footer class="footer">
       <p>
         Last updated: {lastUpdated}.
       </p>
-      <p>
-        Photo by <a href="https://www.flickr.com/people/ttcg95">Tim</a>.
-      </p>
+      <!-- <p> -->
+      <!--   Photo by <a href="https://www.flickr.com/people/ttcg95">Tim</a>. -->
+      <!-- </p> -->
     </footer>
 
 </body>
