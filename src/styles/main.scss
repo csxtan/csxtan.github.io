@@ -105,7 +105,7 @@ $break-3: $max-width;
 $h1-weight: 500;
 $header-weight: 500;
 
-$h1-size: 1.6rem;
+$h1-size: 1.8rem;
 $h2-size: 1.4rem;
 
 $text-size: 1rem;
@@ -150,6 +150,7 @@ img.headshot {
   display: block;
   max-width: 8rem;
   margin: auto;
+  // margin: $--space-075 auto $--space-075;
 }
 
 h1 {
@@ -157,6 +158,7 @@ h1 {
   font-weight: $h1-weight;
   color: $name-color;
   font-size: $h1-size;
+  margin: $--space-225 0 $--space-150;
 }
 
 // @ larger than mobile
@@ -280,60 +282,11 @@ $link-triangle-gap: 0.4rem;  // gap between triangle and link text
     // }
   }
 
-
-  // formatting second-level list + triangle decoration
-  ul li:has(a) {
-
-    // padding-left moves all lines together left to right
-    // padding-left: $--space-150;
-    // padding-left: $--space-115;
-
-    // make spacing better when the list items are side by side on larger displays
-    // padding-right: 0.6rem;
-
-
-    // Triangle adornment on links (removed)
-
-    // // text-indent moves top line relative to the rest of the lines
-    // // changing the gap between triangle and the link will also move the top line relative to the rest
-    // text-indent: -#{$link-triangle-gap};
-
-    // // prevent triangle being on a separate line
-    // p {
-    //   display: inline;
-    // }
-
-    // // add triangle (removed)
-    // &::before {
-    //   content: "\23F5";  // right triangle ⏵
-    //   font-size: 0.7rem;
-    //   color: $dark-blue;
-
-    //   // otherwise triangle gets underlined
-    //   display: inline-block;
-
-    //   margin-right: $link-triangle-gap;
-    // }
-
-    // // fix the case when inline <p> adds extra left margin
-    // &:has(p)::before {
-    //   margin-right: calc($link-triangle-gap - 0.3rem)
-    // }
-
-
-    // extra space after italics and bold (ex. journal title)
-    // strong em::after {
-    //   content: "\2006";  // 6 per em space
-    // }
-    // em::after {
-    //   content: "\2006";  // 6 per em space
-    // }
-  }
   > li, > li p {
     display: inline;
     margin: 0;
     padding: 0;
-    font-size: 1rem;
+    // font-size: 1rem;
   }
 
   // STYLIZED LISTS / additional text formatting in lists
@@ -341,14 +294,25 @@ $link-triangle-gap: 0.4rem;  // gap between triangle and link text
   p:first-child {
     color: $title-color;
   }
-  li {
-    font-size: 0.95rem;
-  }
+  // li {
+  //   font-size: 0.95rem;
+  // }
+  // font-size: 0.95rem;
+  // li strong {
+  //   font-size: 1rem;
+  // }
 }
 
-li > ul > li:not(:first-child)::before {
-    content: "\2006\2006";
+li > ul > li:not(:last-child)::after {
+    content: "\2006\2006\00B7";
   }
+
+ul > li {
+    font-size: 0.95rem;
+    > p > strong, > strong {
+        font-size: 1rem;
+    }
+}
 
 
 
