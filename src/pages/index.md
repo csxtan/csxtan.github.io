@@ -5,9 +5,9 @@ layout: ./_index.astro
 
 # Cindy Tan
 
-I am a PhD student at the University of Chicago. My advisor is [Benson Farb](http://www.math.uchicago.edu/~farb/). Previously, I was an undergraduate at the University of British Columbia. 
+I am a PhD student at the University of Chicago, currently on the academic job market. My advisor is [Benson Farb](http://www.math.uchicago.edu/~farb/). Previously, I was an undergraduate at the University of British Columbia. 
 
-I am currently interested in ball quotients, curve arrangements on complex algebraic surfaces, and lattices of elliptic fibred surfaces.
+My research interests include complex ball quotients, curve arrangements on surfaces, K3 surfaces, and elliptic fibrations.
 
 My email is <a id="email" href="mailto:&#x63;&#x73;&#x78;&#x74;&#x61;&#x6e;&#x40;&#x75;&#x63;&#x68;&#x69;&#x63;&#x61;&#x67;&#x6f;&#x2e;&#x65;&#x64;&#x75;">csxtan@<span style="display:none;">cindytan@</span>uchicago.edu</a>. Here is my [CV](cv.pdf).
    
