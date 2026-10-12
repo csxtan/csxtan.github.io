@@ -9,7 +9,7 @@
 
 // FONT FAMILIES
 
-$family-serif: Times, serif;
+$family-serif: "Times New Roman", serif;
 $family-sans-serif: Helvetica, Arial, sans-serif;
 
 
@@ -280,7 +280,14 @@ $link-triangle-gap: 0.4rem;  // gap between triangle and link text
     // a:not(:first-child) {
     //     padding-left: 0.6rem;
     // }
+    a::before {
+        content: '\[';
+    }
+    a::after {
+        content: '\]';
+    }
   }
+
 
   > li, > li p {
     display: inline;
@@ -294,17 +301,11 @@ $link-triangle-gap: 0.4rem;  // gap between triangle and link text
   p:first-child {
     color: $title-color;
   }
-  // li {
-  //   font-size: 0.95rem;
-  // }
-  // font-size: 0.95rem;
-  // li strong {
-  //   font-size: 1rem;
-  // }
 }
 
 li > ul > li:not(:last-child)::after {
-    content: "\2006\2006\00B7";
+    // content: "\2006\2006\00B7";
+    content: "\2006";
   }
 
 ul > li {
