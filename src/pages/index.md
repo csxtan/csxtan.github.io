@@ -24,7 +24,7 @@ My email is <a id="email" href="mailto:&#x63;&#x73;&#x78;&#x74;&#x61;&#x6e;&#x40
 
 - **Spaces of generators for matrix algebras with involution**
   (with [Ben Williams](https://personal.math.ubc.ca/~tbjw/) and Taeuk Nam) 
-  - (2022) _Linear and Multilinear Algebra_ 71(8)
+  - (2023) _Linear and Multilinear Algebra_ 71(8)
   - [doi](https://doi.org/10.1080/03081087.2022.2063244)
   - [arXiv](https://arxiv.org/abs/1912.03027)
 
