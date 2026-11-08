@@ -30,7 +30,8 @@ My email is <a id="email" href="mailto:&#x63;&#x73;&#x78;&#x74;&#x61;&#x6e;&#x40
 
 
 ## Invited Talks
-
+- **Ball quotient structures on complex surfaces**
+  - Geometric Analysis Seminar, Purdue University, Nov 2026 (upcoming)
 - **Small quotients of surface braid groups**
   - Nearly Carbon Neutral Geometry and Topology Conference, Jun 2023
   - [slides](2023-ncngt.pdf)
