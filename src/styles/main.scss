@@ -275,11 +275,12 @@ $link-triangle-gap: 0.4rem;  // gap between triangle and link text
 
   // treat annotations as rectangular blocks that can wrap
   ul li, ul li p {
-    display: inline;
+    // display: inline;
 
     // a:not(:first-child) {
-    //     padding-left: 0.6rem;
-    // }
+    a {
+        padding-left: 0.2rem;
+    }
     a::before {
         content: '\[';
     }
@@ -312,6 +313,9 @@ ul > li {
     font-size: 0.95rem;
     > p > strong, > strong {
         font-size: 1rem;
+    }
+    > p > em, > em{
+        font-size: 1.01rem;
     }
 }
 
